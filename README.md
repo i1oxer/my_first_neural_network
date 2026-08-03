@@ -8,10 +8,10 @@
 2. Бюджет фильма
 
 Реализованная математика
-Forward Pass: Взвешенная сумма $z = W \cdot X + b$ и функция активации Сигмоида $\sigma(z) = \frac{1}{1 + e^{-z}}$
-Loss Function Квадратичная ошибка (MSE) $L = (y_{true} - y_{pred})^2$.
-Backpropagation Вычисление градиентов с использованием правила цепочки (Chain Rule) $\frac{\partial L}{\partial W}$.
-Optimization Градиентный спуск для обновления весов w и смещения b.
+- Forward Pass: Взвешенная сумма $z = W \cdot X + b$ и функция активации Сигмоида $\sigma(z) = \frac{1}{1 + e^{-z}}$
+- Loss Function: Квадратичная ошибка (MSE) $L = (y_{true} - y_{pred})^2$.
+- Backpropagation: Вычисление градиентов с использованием правила цепочки (Chain Rule) $\frac{\partial L}{\partial W}$.
+- Optimization: Градиентный спуск для обновления весов w и смещения b.
 
 
 Не требует установки сторонних библиотек, только стандартный Python 3.x:
